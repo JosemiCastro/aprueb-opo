@@ -624,11 +624,11 @@
     "verificado_corpus": false
   },
   {
-    "articulo": "—",
+    "articulo": "art. 26",
     "enunciado": "¿Qué figura canaliza las quejas y sugerencias de la audiencia de Canal Sur?",
-    "explicacion": "El Defensor de la Audiencia vela por los derechos de los espectadores y oyentes.",
+    "explicacion": "El art. 26 de la Carta crea el órgano interno de Defensa de la Audiencia, que canaliza las quejas y sugerencias de la audiencia; el art. 9 del Estatuto Profesional lo desarrolla como Defensor de la Audiencia. La Ley 18/2007 no crea esta figura.",
     "id": "CSUR-PPR-T05-009",
-    "ley": "Ley 18/2007",
+    "ley": "Carta del Servicio Público de la RTVA",
     "perfil": [
       "csur-ppr"
     ],
